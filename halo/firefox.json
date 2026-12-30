@@ -1,7 +1,13 @@
 {
   "addons": {
     "halo@d15aro": {
-      "updates": []
+      "updates": [
+        {
+          "version": "0.2.9",
+          "update_link": "https://raw.githubusercontent.com/d15aro/updates/main/halo/halo-0.2.9.xpi",
+          "update_hash": "sha256:3b9404bdd725d86ff253be62e99dda55aae693c6bacb3f06e2e5a03c322446b6"
+        }
+      ]
     }
   }
 }
