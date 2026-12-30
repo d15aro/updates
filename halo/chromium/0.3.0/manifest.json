@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Halo",
-  "version": "0.2.9",
+  "version": "0.3.0",
   "description": "Личный менеджер паролей",
   "icons": {
     "16": "icons/16.png",
@@ -24,7 +24,7 @@
     "open_in_tab": true
   },
   "background": {
-    "service_worker": "background-0.2.9.js",
+    "service_worker": "background-0.3.0.js",
     "type": "module"
   },
   "content_scripts": [
@@ -37,6 +37,16 @@
       ],
       "all_frames": true,
       "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://*/*"
+      ],
+      "js": [
+        "passkeys.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
     }
   ],
   "permissions": [
