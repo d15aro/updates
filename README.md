@@ -6,5 +6,6 @@
 | --- | --- |
 | [`halo`](halo) | Halo, менеджер паролей |
 | [`wardogs-stats`](wardogs-stats) | WARDOGS Stats, статистика матча для Stream Deck: [скачать](https://github.com/d15aro/updates/raw/main/wardogs-stats/WARDOGS-Stats.streamDeckPlugin) |
+| [`replay`](replay) | Replay, запись игровых моментов. Файлы зашифрованы, их открывает только сама программа |
 
 У каждой программы своя папка и свой ключ подписи. Закрытых ключей и исходного кода здесь нет.
