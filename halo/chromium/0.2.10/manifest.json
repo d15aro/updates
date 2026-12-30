@@ -1,0 +1,64 @@
+{
+  "manifest_version": 3,
+  "name": "Halo",
+  "version": "0.2.10",
+  "description": "Личный менеджер паролей",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    },
+    "default_title": "Halo"
+  },
+  "options_ui": {
+    "page": "app.html",
+    "open_in_tab": true
+  },
+  "background": {
+    "service_worker": "background-0.2.10.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": [
+    "alarms",
+    "clipboardRead",
+    "clipboardWrite",
+    "identity",
+    "idle",
+    "storage",
+    "tabs",
+    "unlimitedStorage",
+    "favicon",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "https://oauth2.googleapis.com/*",
+    "https://www.googleapis.com/*",
+    "https://*/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https: https://oauth2.googleapis.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0Ek3hXOjq/ctZKCEH9g46ZdjANwnEh3/FJ/b0x8Avehoc+HqpIinYiDYnQneq0ecNZxJdqa4/OKJDsn5FVMoJm0KJuaEwDiaNs7b9/u4FijrTM95uFAncPeLJPgyO0SIz/t0Tqs0e8sWsP/l5Qvj/EVjMFDMb0lOYa62W53a+nUF4eOrMxIbblDJ+6UKqgRz64drovxuATJAVAcUgSP/tYJ50JgHU1HhK1NbMKMD2e+isbJuVO4iyc3D7IJmOfkV0WeQjwk3LKcGZjRVsKHgGz7i+urz/gPllS4vLJdu+xvd7UxJPaJYwEj2A6yrpZO8JOakgNo88CeQR6OR2eGTvwIDAQAB",
+  "minimum_chrome_version": "123"
+}
