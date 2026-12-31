@@ -3,9 +3,9 @@
     "halo@d15aro": {
       "updates": [
         {
-          "version": "0.3.0",
-          "update_link": "https://raw.githubusercontent.com/d15aro/updates/main/halo/halo-0.3.0.xpi",
-          "update_hash": "sha256:d604af01837084bb7ebda2e67ee8c1935d81cfeca3632644317fcdace14b0054"
+          "version": "0.3.1",
+          "update_link": "https://raw.githubusercontent.com/d15aro/updates/main/halo/halo-0.3.1.xpi",
+          "update_hash": "sha256:91b2f12a3a45239fcfc5a4a2d3e65cc250ab6f54e83e47e42b7bcec4dad5e040"
         }
       ]
     }
