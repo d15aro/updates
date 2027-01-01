@@ -1,1 +1,0 @@
-var e=document.querySelector("textarea");chrome.runtime.onMessage.addListener((o,r,c)=>{r.id!==chrome.runtime.id||o?.to!=="offscreen"||(e.value=o.op==="clear"?" ":"",e.focus(),e.select(),document.execCommand(o.op==="clear"?"copy":"paste"),c(e.value))});
